@@ -1,0 +1,4 @@
+build:
+	./dockerquick.sh
+
+
